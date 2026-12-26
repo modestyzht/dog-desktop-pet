@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+dist/
+dist-electron/
+release/
+out/
+.cache/
+*.log
+.env
+.env.*
+assets/source/*
+!assets/source/README.md
