@@ -15,7 +15,18 @@
     "dog/sleep/sleep-0001.webp"
   ],
   "walk": [
-    "dog/walk/walk-0001.webp"
+    "dog/walk/walk-0001.webp",
+    "dog/walk/walk-0002.webp",
+    "dog/walk/walk-0003.webp",
+    "dog/walk/walk-0004.webp",
+    "dog/walk/walk-0005.webp",
+    "dog/walk/walk-0006.webp",
+    "dog/walk/walk-0007.webp",
+    "dog/walk/walk-0008.webp",
+    "dog/walk/walk-0009.webp",
+    "dog/walk/walk-0010.webp",
+    "dog/walk/walk-0011.webp",
+    "dog/walk/walk-0012.webp"
   ],
   "pet": [
     "dog/pet/pet-0001.webp"

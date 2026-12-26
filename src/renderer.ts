@@ -42,7 +42,7 @@ const fallbackFrames: Record<DogStateUpdate['state'], string[]> = {
 
 const frameDelay: Record<DogStateUpdate['state'], number> = {
   idle: 1000,
-  walk: 360,
+  walk: 120,
   happy: 240,
   pet: 420,
   sleep: 1200,
