@@ -70,6 +70,7 @@ body { user-select: none; }
 .state-attention #dog-image { animation: attention 500ms ease-in-out 2; }
 .state-sleep #dog-image { animation: sleep 3s ease-in-out infinite; }
 .state-drag #dog-image { animation: drag 700ms ease-in-out infinite alternate; }
+.state-blink #dog-image { animation: blink-bob 1.7s ease-in-out; }
 
 @keyframes breathe { 0%, 100% { transform: scaleX(var(--direction, 1)) translateY(0); } 50% { transform: scaleX(var(--direction, 1)) translateY(-4px); } }
 @keyframes step { from { transform: scaleX(var(--direction, 1)) translateY(0) rotate(-1deg); } to { transform: scaleX(var(--direction, 1)) translateY(-7px) rotate(1deg); } }
@@ -78,6 +79,7 @@ body { user-select: none; }
 @keyframes attention { 0%, 100% { transform: scaleX(var(--direction, 1)) rotate(0); } 50% { transform: scaleX(var(--direction, 1)) rotate(8deg); } }
 @keyframes sleep { 0%, 100% { transform: scaleX(var(--direction, 1)) rotate(0) translateY(4px); } 50% { transform: scaleX(var(--direction, 1)) rotate(-3deg) translateY(9px); } }
 @keyframes drag { from { transform: scaleX(var(--direction, 1)) translateY(0); } to { transform: scaleX(var(--direction, 1)) translateY(-8px); } }
+@keyframes blink-bob { 0%, 100% { transform: scaleX(var(--direction, 1)) translateY(0); } 50% { transform: scaleX(var(--direction, 1)) translateY(-3px); } }
 
 @media (prefers-reduced-motion: reduce) {
   #dog-image, #bubble { animation: none !important; transition: none; }

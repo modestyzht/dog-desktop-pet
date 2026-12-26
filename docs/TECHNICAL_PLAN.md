@@ -26,6 +26,7 @@ Electron 提供透明无边框窗口、始终置顶、系统托盘、多显示�
 - `happy` 摇尾巴或兴奋
 - `pet` 被抚摸
 - `sleep` 睡觉
+- `blink` 眨眼和舔鼻
 - `drag` 被拖动
 - `surprised` 点击后的短暂反应
 

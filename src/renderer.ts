@@ -38,6 +38,7 @@ const fallbackFrames: Record<DogStateUpdate['state'], string[]> = {
   sleep: ['/dog/sleep/sleep-0001.webp'],
   drag: ['/dog/idle/idle-0001.webp'],
   attention: ['/dog/attention/attention-0001.webp'],
+  blink: ['/dog/idle/idle-0001.webp'],
 };
 
 const frameDelay: Record<DogStateUpdate['state'], number> = {
@@ -45,9 +46,10 @@ const frameDelay: Record<DogStateUpdate['state'], number> = {
   walk: 120,
   happy: 240,
   pet: 420,
-  sleep: 1200,
+  sleep: 180,
   drag: 420,
   attention: 320,
+  blink: 105,
 };
 
 async function loadManifest() {
@@ -67,8 +69,17 @@ function playFrames(state: DogStateUpdate['state']) {
   animationIndex = 0;
   if (image) image.src = assetUrl(animationFrames[0]);
   if (animationFrames.length < 2) return;
+  const loopAnimation = state !== 'blink';
   animationTimer = window.setInterval(() => {
-    animationIndex = (animationIndex + 1) % animationFrames.length;
+    if (animationIndex >= animationFrames.length - 1) {
+      if (!loopAnimation) {
+        window.clearInterval(animationTimer);
+        return;
+      }
+      animationIndex = 0;
+    } else {
+      animationIndex += 1;
+    }
     if (image) image.src = assetUrl(animationFrames[animationIndex]);
   }, frameDelay[state]);
 }
@@ -82,7 +93,7 @@ function showBubble(text: string, duration = 1800) {
 }
 
 function applyState(update: DogStateUpdate) {
-  root?.classList.remove('state-idle', 'state-walk', 'state-happy', 'state-pet', 'state-sleep', 'state-drag', 'state-attention');
+  root?.classList.remove('state-idle', 'state-walk', 'state-happy', 'state-pet', 'state-sleep', 'state-drag', 'state-attention', 'state-blink');
   root?.classList.add(`state-${update.state}`);
   root?.style.setProperty('--direction', String(update.direction));
   playFrames(update.state);

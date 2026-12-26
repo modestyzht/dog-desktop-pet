@@ -1,6 +1,6 @@
 import { contextBridge, ipcRenderer } from 'electron';
 
-export type DogState = 'idle' | 'walk' | 'happy' | 'pet' | 'sleep' | 'drag' | 'attention';
+export type DogState = 'idle' | 'walk' | 'happy' | 'pet' | 'sleep' | 'drag' | 'attention' | 'blink';
 
 export interface DogStateUpdate {
   state: DogState;

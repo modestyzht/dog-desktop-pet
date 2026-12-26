@@ -47,3 +47,14 @@ docs/                     技术方案和素材规范
 ## 隐私说明
 
 基础互动不需要网络连接。视频和图片默认只在本机处理，不上传到第三方服务。AI 对话或语音功能会作为可选插件加入，并且不会把密钥写入仓库。
+
+## 素材扩展
+
+仓库内置了透明动作表处理脚本。你可以把新的规则网格 PNG 放进本机的 `assets/source/raw`，再运行下面的命令。原始图片目录默认被 Git 忽略，公开仓库只需要提交处理后的 WebP 帧。
+
+```powershell
+python scripts/media/process_sprite_sheet.py assets/source/raw/my-action.png `
+  --action my-action --columns 4 --rows 4
+```
+
+它会自动拆帧、统一尺寸、保持动作中的角色位置稳定，并更新 `assets/processed/dog/manifest.json`。

@@ -12,7 +12,22 @@
     "dog/sit/sit-0001.webp"
   ],
   "sleep": [
-    "dog/sleep/sleep-0001.webp"
+    "dog/sleep/sleep-0001.webp",
+    "dog/sleep/sleep-0002.webp",
+    "dog/sleep/sleep-0003.webp",
+    "dog/sleep/sleep-0004.webp",
+    "dog/sleep/sleep-0005.webp",
+    "dog/sleep/sleep-0006.webp",
+    "dog/sleep/sleep-0007.webp",
+    "dog/sleep/sleep-0008.webp",
+    "dog/sleep/sleep-0009.webp",
+    "dog/sleep/sleep-0010.webp",
+    "dog/sleep/sleep-0011.webp",
+    "dog/sleep/sleep-0012.webp",
+    "dog/sleep/sleep-0013.webp",
+    "dog/sleep/sleep-0014.webp",
+    "dog/sleep/sleep-0015.webp",
+    "dog/sleep/sleep-0016.webp"
   ],
   "walk": [
     "dog/walk/walk-0001.webp",
@@ -36,5 +51,23 @@
     "dog/happy/happy-0002.webp",
     "dog/happy/happy-0003.webp",
     "dog/happy/happy-0004.webp"
+  ],
+  "blink": [
+    "dog/blink/blink-0001.webp",
+    "dog/blink/blink-0002.webp",
+    "dog/blink/blink-0003.webp",
+    "dog/blink/blink-0004.webp",
+    "dog/blink/blink-0005.webp",
+    "dog/blink/blink-0006.webp",
+    "dog/blink/blink-0007.webp",
+    "dog/blink/blink-0008.webp",
+    "dog/blink/blink-0009.webp",
+    "dog/blink/blink-0010.webp",
+    "dog/blink/blink-0011.webp",
+    "dog/blink/blink-0012.webp",
+    "dog/blink/blink-0013.webp",
+    "dog/blink/blink-0014.webp",
+    "dog/blink/blink-0015.webp",
+    "dog/blink/blink-0016.webp"
   ]
 }

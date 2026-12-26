@@ -2,7 +2,7 @@ import { app, BrowserWindow, Menu, nativeImage, screen, Tray } from 'electron';
 import { ipcMain } from 'electron';
 import { join } from 'node:path';
 
-type DogState = 'idle' | 'walk' | 'happy' | 'pet' | 'sleep' | 'drag' | 'attention';
+type DogState = 'idle' | 'walk' | 'happy' | 'pet' | 'sleep' | 'drag' | 'attention' | 'blink';
 type DogEvent = 'click' | 'double-click' | 'hover' | 'feed' | 'sleep' | 'wake';
 
 let mainWindow: BrowserWindow | null = null;
@@ -22,6 +22,7 @@ const messages: Record<DogState, string> = {
   sleep: '我先眯一会儿。',
   drag: '带我去哪里？',
   attention: '你在看我吗？',
+  blink: '看我一下。',
 };
 
 function displayForWindow() {
@@ -69,14 +70,23 @@ function tick() {
     setState('idle', 2800);
     return;
   }
+  if (state === 'blink') {
+    setState('idle', 2200);
+    return;
+  }
   if (state === 'walk') {
     setState('idle', 2200);
     return;
   }
-  if (state === 'idle' && Math.random() < 0.02) {
-    setState('walk', 6000 + Math.round(Math.random() * 4000));
-  } else {
-    stateUntil = Date.now() + 2000 + Math.round(Math.random() * 3500);
+  if (state === 'idle') {
+    const roll = Math.random();
+    if (roll < 0.02) {
+      setState('walk', 6000 + Math.round(Math.random() * 4000));
+    } else if (roll < 0.14) {
+      setState('blink', 1900);
+    } else {
+      stateUntil = Date.now() + 2000 + Math.round(Math.random() * 3500);
+    }
   }
 }
 
