@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dog Desktop Pet</title>
+  </head>
+  <body>
+    <main id="pet-root" aria-label="桌面狗狗">
+      <div id="bubble" role="status" aria-live="polite"></div>
+      <button id="pet" type="button" aria-label="和狗狗互动">
+        <img id="dog-image" src="dog/dev-dog.svg" alt="桌面狗狗" draggable="false" />
+      </button>
+    </main>
+    <script type="module" src="/renderer.ts"></script>
+  </body>
+</html>
