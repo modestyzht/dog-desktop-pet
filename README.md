@@ -5,7 +5,7 @@
 ## 给朋友的安装方式
 
 1. 打开 GitHub 仓库的 Releases 页面
-2. 下载最新的 `DogDesktopPet-Setup.exe`
+2. 下载最新的 `DogDesktopPet-Setup-版本号.exe`
 3. 双击安装并启动
 
 项目会在每次发布时由 GitHub Actions 自动构建 Windows 安装包。朋友不需要安装 Node.js、Python 或 Git。
