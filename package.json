@@ -1,6 +1,6 @@
 {
   "name": "dog-desktop-pet",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "private": true,
   "description": "A Windows desktop pet based on the user's dog photos and videos.",
   "author": "modestyzht",
@@ -40,6 +40,7 @@
       "package.json"
     ],
     "win": {
+      "artifactName": "DogDesktopPet-Setup-${version}.${ext}",
       "target": [
         {
           "target": "nsis",
