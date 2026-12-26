@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "description": "A Windows desktop pet based on the user's dog photos and videos.",
+  "author": "modestyzht",
+  "license": "MIT",
   "main": "dist-electron/main.js",
   "scripts": {
     "dev": "concurrently -k \"vite --host 127.0.0.1\" \"tsc -p tsconfig.electron.json --watch\" \"wait-on http://127.0.0.1:5173 dist-electron/main.js && electron . --dev\"",
@@ -46,7 +48,7 @@
           ]
         }
       ],
-      "icon": "assets/tray.png"
+      "icon": "assets/icon.png"
     },
     "nsis": {
       "oneClick": false,
